@@ -5077,5 +5077,49 @@
     "thriller film"
    ]
   }
+ },
+ "You Can See Everything": {
+  "page": "You Can See Everything",
+  "url": "https://upload.wikimedia.org/wikipedia/en/9/9d/You_Can_See_Everything_poster.jpeg",
+  "meta": {
+   "year": "2026",
+   "runtime": 174,
+   "directors": [
+    "Lance Oppenheim",
+    "Nathan Fielder"
+   ],
+   "genres": [
+    "documentary film"
+   ]
+  }
+ },
+ "NAZA": {
+  "page": "NAZA (film)",
+  "url": "https://upload.wikimedia.org/wikipedia/en/0/03/NAZA_poster.jpeg",
+  "meta": {
+   "year": "2026",
+   "runtime": 80,
+   "directors": [
+    "Yuval Abraham",
+    "Rachel Szor"
+   ],
+   "genres": [
+    "documentary film"
+   ]
+  }
+ },
+ "Magnolia": {
+  "page": "Magnolia (film)",
+  "url": "https://upload.wikimedia.org/wikipedia/en/4/4b/Magnolia_poster.png",
+  "meta": {
+   "year": "1999",
+   "runtime": 188,
+   "directors": [
+    "Paul Thomas Anderson"
+   ],
+   "genres": [
+    "drama film"
+   ]
+  }
  }
 }
