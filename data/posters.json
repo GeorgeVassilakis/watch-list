@@ -5121,5 +5121,20 @@
     "drama film"
    ]
   }
+ },
+ "Avengers: Doomsday": {
+  "page": "Avengers: Doomsday",
+  "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg",
+  "meta": {
+   "year": "2026",
+   "directors": [
+    "Joe Russo",
+    "Anthony Russo"
+   ],
+   "genres": [
+    "science fiction film",
+    "action film"
+   ]
+  }
  }
 }
