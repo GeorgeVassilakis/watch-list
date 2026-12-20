@@ -69,5 +69,12 @@
    "pages": 225,
    "subjects": "Viajes alrededor del mundo, Translations into Gujarati, Fiction"
   }
+ },
+ "the infinity machine::sebastian mallaby": {
+  "source": "openlibrary: The Infinity Machine",
+  "url": "https://covers.openlibrary.org/b/id/15203597-L.jpg",
+  "meta": {
+   "year": 2026
+  }
  }
 }
