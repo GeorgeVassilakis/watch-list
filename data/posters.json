@@ -5136,5 +5136,20 @@
     "action film"
    ]
   }
+ },
+ "The Accountant": {
+  "page": "The Accountant (2016 film)",
+  "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/The_Accountant_%282016_film%29.png",
+  "meta": {
+   "year": "2016",
+   "runtime": 128,
+   "directors": [
+    "Gavin O'Connor"
+   ],
+   "genres": [
+    "thriller film",
+    "drama film"
+   ]
+  }
  }
 }
