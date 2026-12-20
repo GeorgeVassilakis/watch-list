@@ -5151,5 +5151,35 @@
     "drama film"
    ]
   }
+ },
+ "Ad Astra": {
+  "page": "Ad Astra (film)",
+  "url": "https://upload.wikimedia.org/wikipedia/en/c/cb/Ad_Astra_-_film_poster.jpg",
+  "meta": {
+   "year": "2019",
+   "runtime": 123,
+   "directors": [
+    "James Gray"
+   ],
+   "genres": [
+    "science fiction film",
+    "thriller film"
+   ]
+  }
+ },
+ "Mission: Impossible – Ghost Protocol": {
+  "page": "Mission: Impossible – Ghost Protocol",
+  "url": "https://upload.wikimedia.org/wikipedia/en/b/b5/Mission_impossible_ghost_protocol.jpg",
+  "meta": {
+   "year": "2011",
+   "runtime": 132,
+   "directors": [
+    "Brad Bird"
+   ],
+   "genres": [
+    "action film",
+    "thriller film"
+   ]
+  }
  }
 }
