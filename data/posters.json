@@ -5181,5 +5181,50 @@
     "thriller film"
    ]
   }
+ },
+ "A Few Good Men": {
+  "page": "A Few Good Men",
+  "url": "https://upload.wikimedia.org/wikipedia/en/4/45/A_Few_Good_Men_poster.jpg",
+  "meta": {
+   "year": "1992",
+   "runtime": 138,
+   "directors": [
+    "Rob Reiner"
+   ],
+   "genres": [
+    "trial film",
+    "thriller film"
+   ]
+  }
+ },
+ "Supergirl": {
+  "page": "Supergirl (2026 film)",
+  "url": "https://upload.wikimedia.org/wikipedia/en/5/58/Supergirl_%282026_film%29_poster.jpg",
+  "meta": {
+   "year": "2026",
+   "runtime": 108,
+   "directors": [
+    "Craig Gillespie"
+   ],
+   "genres": [
+    "superhero film",
+    "action film"
+   ]
+  }
+ },
+ "Dune: Part Three": {
+  "page": "Dune: Part Three",
+  "url": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg",
+  "meta": {
+   "year": "2026",
+   "runtime": 150,
+   "directors": [
+    "Denis Villeneuve"
+   ],
+   "genres": [
+    "epic film",
+    "science fiction film"
+   ]
+  }
  }
 }
